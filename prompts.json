@@ -1,0 +1,26 @@
+[
+  {
+    "milestone": "Setting up your testing framework / Initial Architecture",
+    "prompt": "Create the boilerplate HTML, CSS, and modular JS files for a Sudoku game. Ensure the design is responsive and includes a dark mode toggle."
+  },
+  {
+    "milestone": "Ensuring the Sudoku board has only one unique solution",
+    "prompt": "Write a Sudoku generator in JS. Start with a fully filled, valid board. Then, write a function that removes numbers one by one, checking after each removal that a backtracking solver still finds exactly ONE unique solution. Stop when the target difficulty is reached."
+  },
+  {
+    "milestone": "Checking for a top 10 score and storing the top 10 in local storage",
+    "prompt": "Implement a leaderboard in app.js. When the game is completed (all cells correct), prompt the user for their name. Save an object with {name, time, difficulty, hints} to an array in localStorage. Sort the array by time, keep only the top 10, and display it in the aside."
+  },
+  {
+    "milestone": "Styling the grid so the 3x3 squares have different colors",
+    "prompt": "In the JS rendering loop for the 9x9 grid, use math to determine which 3x3 sub-grid a cell belongs to. Apply an 'alt-bg' class so that the 3x3 squares alternate in color like a checkerboard. Ensure there are no layout shifts."
+  },
+  {
+    "milestone": "Adding interactive game features",
+    "prompt": "Add functionality for 'Check' and 'Hint' buttons. Check should highlight cells that do not match the solution array. Hint should find one empty cell, fill it with the correct number from the solution array, and lock it."
+  },
+  {
+    "milestone": "Stretch Goal: Used Numbers Tracker",
+    "prompt": "Add a visual tracker below the board showing numbers 1-9. Every time a user inputs a number or a hint is used, count the occurrences of each number on the board. If a number is used 9 times, highlight it in the tracker."
+  }
+]

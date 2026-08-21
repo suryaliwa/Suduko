@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Sudoku</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Sudoku</h1>
+        <button id="theme-toggle" aria-label="Toggle Dark Mode">🌓 Dark Mode</button>
+    </header>
+
+    <main class="container">
+        <!-- Controls Section -->
+        <section class="controls">
+            <div class="control-group">
+                <label for="difficulty">Difficulty:</label>
+                <select id="difficulty">
+                    <option value="easy">Easy</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+            <button id="new-game-btn" class="primary-btn">New Game</button>
+            <div class="timer">Time: <span id="time-display">00:00</span></div>
+            <div class="actions">
+                <button id="hint-btn">💡 Hint</button>
+                <button id="check-btn">🔍 Check</button>
+            </div>
+            
+            <div id="message-container" class="message hidden" aria-live="polite"></div>
+        </section>
+
+        <!-- Game Board Section -->
+        <section class="board-section">
+            <div id="sudoku-board" class="sudoku-grid">
+                <!-- Cells injected via JS -->
+            </div>
+            <div class="number-tracker">
+                <h3>Number Tracker</h3>
+                <div id="tracker-grid" class="tracker-grid">
+                    <!-- 1-9 tracker injected via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Leaderboard Section -->
+        <aside class="leaderboard">
+            <h2>🏆 Top 10 Scores</h2>
+            <ul id="leaderboard-list">
+                <!-- Leaderboard entries injected via JS -->
+            </ul>
+        </aside>
+    </main>
+
+    <script src="sudokuLogic.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
